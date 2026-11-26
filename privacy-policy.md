@@ -24,6 +24,7 @@ An account, registered with your email address, is required to use the Applicati
 
 * email address and account identifier;
 * wishlist items you add (name, price, brand, model, links, image links, notes) and the decisions you make about them;
+* savings goals you create (name, description, amount, currency) and the contributions you record for them;
 * your answers and notes in the reflection questions;
 * your progress in the Application (experience points, coins, rewards, home items);
 * your time zone and language;
