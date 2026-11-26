@@ -35,13 +35,9 @@ We use this information to provide the Application, to keep your progress, to se
 
 Your data is stored and processed on our behalf by Supabase, which provides database and authentication hosting. Data is transmitted to Supabase over encrypted connections and is protected by access rules that allow each user to access only their own data.
 
-## Advertising
+## Advertising and payments
 
-The Application may offer optional rewarded ads (watching an ad in exchange for in-app coins). Ads are provided by Google AdMob, which may collect device identifiers and usage data in accordance with its own privacy policy. Where required by law, we ask for your consent before showing personalized ads.
-
-## Payments
-
-Optional in-app purchases (tips) are processed by Google Play Billing. We do not receive or store your payment card details.
+The Application does not show ads and does not offer in-app purchases. If this changes, we will update this Privacy Policy before the version with ads or purchases is released.
 
 ## Crash reports
 
@@ -52,13 +48,13 @@ Crash reports are sent to Firebase Crashlytics (Google) only if you enable "Cras
 Where the GDPR applies, the Service Provider relies on the following lawful bases:
 
 * Contract performance: processing necessary to provide the Application to you (account, wishlist, progress, service messages).
-* Consent: where you have given consent, such as to crash reports, personalized advertising or push notifications. You may withdraw consent at any time without affecting processing that occurred before withdrawal.
+* Consent: where you have given consent, such as to crash reports or push notifications. You may withdraw consent at any time without affecting processing that occurred before withdrawal.
 * Legitimate interests: maintaining network and information security and preventing fraud and abuse, provided those interests are not overridden by your data protection rights or fundamental freedoms.
 * Legal obligation: to comply with laws or government requests.
 
 ## What information does the Application collect automatically?
 
-In addition, the Application may collect certain technical information automatically, such as the type of mobile device you use, your mobile operating system and the way you use the Application. If you enable crash reports or ads, the corresponding service providers (Google) may also receive device identifiers and an IP address as described in their privacy policies.
+In addition, the Application may collect certain technical information automatically, such as the type of mobile device you use, your mobile operating system and the way you use the Application. If you enable crash reports or notifications, the corresponding service provider (Google Firebase) may also receive device identifiers and an IP address as described in its privacy policy.
 
 ## Does the Application collect precise real time location information of the device?
 
@@ -77,8 +73,7 @@ The Application does not make decisions about you based solely on automated proc
 The Service Provider may share your information with the following third-party service providers, which have their own privacy policies:
 
 * [Supabase](https://supabase.com/privacy) (database and authentication hosting);
-* [Google Play Services and Google Play Billing](https://policies.google.com/privacy);
-* [Google AdMob](https://policies.google.com/technologies/partner-sites);
+* [Firebase Cloud Messaging](https://firebase.google.com/support/privacy/) (push notifications, only if you allow them);
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/).
 
 The Service Provider may also disclose your information:
@@ -144,7 +139,7 @@ If you are a resident of California, the CCPA and CPRA provide you with addition
 * Right to know: you can request disclosure of the categories and specific pieces of personal information collected about you.
 * Right to delete: you can request deletion of personal information collected from you, subject to certain exceptions.
 * Right to correct: you can request correction of inaccurate personal information.
-* Right to opt out of the sale or sharing of your personal information for cross-context behavioral advertising.
+* Right to opt out of the sale or sharing of your personal information. The Service Provider does not sell your personal information or share it for cross-context behavioral advertising.
 * Right to non-discrimination for exercising any of your rights.
 
 To exercise any of these rights, contact the Service Provider at soluraizestudio@gmail.com. The Service Provider will verify your request and respond within the timeframes required by law. You may designate an authorized agent to make a request on your behalf.

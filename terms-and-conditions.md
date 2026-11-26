@@ -35,13 +35,9 @@ The Application is designed to help you pause and reflect before a purchase. It 
 
 Experience points, coins, rewards and home items in the Application are virtual. They have no cash value, cannot be exchanged for money or transferred to other accounts, and are provided only for use within the Application. The Service Provider may adjust prices, rewards, limits and the balance of the in-app economy to keep the Application fair and working properly. Progress is linked to your account and is deleted when the account is deleted.
 
-## Advertising
+## Ads and purchases
 
-The Application may offer optional rewarded ads, for example watching an ad in exchange for in-app coins. Ads are provided by Google AdMob. Watching ads is voluntary. The use of data for ads is described in the Privacy Policy.
-
-## In-app purchases and tips
-
-The Application may offer optional in-app purchases, such as tips that support the developer and may grant in-app coins or items. Purchases are processed by Google Play and are subject to Google Play's terms, including its payment and refund rules. Unless required by law or by Google Play's rules, purchases are non-refundable. Charges for the Application or its services will be clearly shown to you before you pay.
+The Application does not currently show ads or offer in-app purchases. If this changes, these Terms will be updated before the version with ads or purchases is released, and any charge will be clearly shown to you before you pay.
 
 ## Termination
 
@@ -67,7 +63,6 @@ The Application uses third-party services that have their own terms and privacy 
 
 * [Supabase](https://supabase.com/terms)
 * [Google Play](https://play.google.com/about/play-terms/)
-* [Google AdMob](https://developers.google.com/admob/terms)
 * [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 
 The Service Provider is not responsible for these services or for their availability.
